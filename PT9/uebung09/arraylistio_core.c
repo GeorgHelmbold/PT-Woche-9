@@ -4,7 +4,7 @@
 
 ArrayList *make_list()
 {
-    int *contents = malloc(0);
+    int *contents = malloc(2*sizeof(ArrayList));
     if (contents == NULL)
     {
         printf("malloc error: contents is null\n");

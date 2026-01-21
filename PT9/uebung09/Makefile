@@ -7,7 +7,7 @@ mvp:
 
 # Build the release binary (includes the fast implementation)
 release:
-	@echo "TODO: add the release build command"
+	$(CC) -o release.out release.c arraylistio_core.c arraylistio_basic.c arraylistio_fast.c
 
 # Build and run the MVP in one step
 mvp-run:
@@ -15,7 +15,7 @@ mvp-run:
 
 # Build and run the release in one step
 release-run:
-	@echo "TODO: add the release build-and-run command"
+	$(CC) -o release.out release.c arraylistio_core.c arraylistio_basic.c arraylistio_fast.c && ./release.out
 
 # good practice: add `make clean` for cleanup
 clean:

@@ -1,8 +1,9 @@
 #include <stdlib.h>
 #include <stdio.h>
 #include <time.h>
-// TODO: includes
-
+#include "arraylistio_core.h"
+#include "arraylistio_fast.h"
+#include "arraylistio_basic.h"
 
 int main(void)
 {
@@ -64,6 +65,12 @@ int main(void)
     // }
 
     list_free(list);
-
+    unsigned long basicstorage = (long)sizeof(ArrayList)*(long)BIG_NUMBER;
+    printf("Die Maximale Speichernutzung der Liste für basic ist: %lu\n", basicstorage);
+    unsigned long faststorage = 1;
+    while(faststorage<basicstorage){
+        faststorage*=2;
+    }
+    printf("Die Maximale Speichernutzung der Liste für fast ist: %lu\n", faststorage);
     return 0;
 }

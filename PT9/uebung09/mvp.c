@@ -1,6 +1,7 @@
 #include <stdlib.h>
 #include <stdio.h>
-// TODO: includes
+#include "arraylistio_basic.h"
+#include "arraylistio_core.h"
 
 int main(void)
 {
